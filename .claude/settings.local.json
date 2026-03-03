@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "defaultMode": "dontAsk",
+    "deny": ["WebFetch", "WebSearch", "Edit", "Write", "NotebookEdit"]
+  },
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true,
+    "allowUnsandboxedCommands": false,
+    "network": {
+      "httpProxyPort": 8080
+    }
+  }
+}
